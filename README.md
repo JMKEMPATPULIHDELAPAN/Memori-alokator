@@ -1,3 +1,3 @@
 # Memori-alokator
 
-Ini adalah implementasi saya yang bertujuan untuk percobaan. Kode ini masih belum semprna dan masih dalam tahap Eksperimental
+Ini adalah portofolio implementasi saya. Kode ini masih belum semprna dan masih dalam tahap Eksperimental
